@@ -1,1 +1,2 @@
-Welcome to the dlnd-slack-wiki wiki!
+# Pages
+- [[Community Guidelines|community-guidelines]]
